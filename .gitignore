@@ -1,0 +1,5 @@
+/build/
+.arduinoIDE/
+.vscode/
+.DS_Store
+*.swp
