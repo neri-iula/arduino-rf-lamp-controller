@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1076" viewBox="0 0 1220 1076" role="img" aria-labelledby="title description">
+<title id="title">Arduino Mega 2560 lamp controller wiring</title>
+<desc id="description">Wiring for the RF receiver and transmitter, matrix keypad, switch, photoresistor divider, status LEDs, IR receiver and optional DS3231 clock. All grounds join Mega GND and all 5V connections use Mega 5V.</desc>
+<g font-family="DejaVu Sans, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="1220" height="1076" rx="0" fill="#eaf1f5" stroke="none"/>
+<text x="28" y="54" fill="#162535" font-size="37" font-weight="700" text-anchor="start">Arduino Mega 2560 wiring</text>
+<text x="29" y="86" fill="#455b6d" font-size="19" font-weight="400" text-anchor="start">Every 5V label shares the Mega 5V rail. Every GND label and ground symbol shares Mega GND.</text>
+<g id="radio" transform="translate(28,109)">
+<rect x="0" y="0" width="572" height="361" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">433.92 MHz radio</text>
+<rect x="343" y="57" width="204" height="129" rx="9" fill="#f2f6fa" stroke="#acbeca"/>
+<text x="356" y="81" fill="#162535" font-size="16" font-weight="700" text-anchor="start">RF receiver</text>
+<text x="26" y="109" fill="#1f59a4" font-size="18" font-weight="700" text-anchor="start">D2</text>
+<polyline points="143,103 343,103" fill="none" stroke="#1f59a4" stroke-width="3"/>
+<circle cx="343" cy="103" r="3.5" fill="#1f59a4" stroke="#1f59a4"/>
+<text x="356" y="109" fill="#162535" font-size="18" font-weight="400" text-anchor="start">DATA</text>
+<text x="26" y="141" fill="#b22a34" font-size="18" font-weight="700" text-anchor="start">5V</text>
+<polyline points="143,135 343,135" fill="none" stroke="#b22a34" stroke-width="3"/>
+<circle cx="343" cy="135" r="3.5" fill="#b22a34" stroke="#b22a34"/>
+<text x="356" y="141" fill="#162535" font-size="18" font-weight="400" text-anchor="start">VCC</text>
+<text x="26" y="172" fill="#15191e" font-size="18" font-weight="700" text-anchor="start">GND</text>
+<polyline points="143,166 343,166" fill="none" stroke="#15191e" stroke-width="3"/>
+<circle cx="343" cy="166" r="3.5" fill="#15191e" stroke="#15191e"/>
+<text x="356" y="172" fill="#162535" font-size="18" font-weight="400" text-anchor="start">GND</text>
+<rect x="343" y="202" width="204" height="130" rx="9" fill="#f2f6fa" stroke="#acbeca"/>
+<text x="356" y="226" fill="#162535" font-size="16" font-weight="700" text-anchor="start">FS1000A transmitter</text>
+<text x="26" y="255" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D10</text>
+<polyline points="143,249 343,249" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="249" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="255" fill="#162535" font-size="18" font-weight="400" text-anchor="start">DATA</text>
+<text x="26" y="286" fill="#b22a34" font-size="18" font-weight="700" text-anchor="start">5V</text>
+<polyline points="143,280 343,280" fill="none" stroke="#b22a34" stroke-width="3"/>
+<circle cx="343" cy="280" r="3.5" fill="#b22a34" stroke="#b22a34"/>
+<text x="356" y="286" fill="#162535" font-size="18" font-weight="400" text-anchor="start">VCC</text>
+<text x="26" y="318" fill="#15191e" font-size="18" font-weight="700" text-anchor="start">GND</text>
+<polyline points="143,312 343,312" fill="none" stroke="#15191e" stroke-width="3"/>
+<circle cx="343" cy="312" r="3.5" fill="#15191e" stroke="#15191e"/>
+<text x="356" y="318" fill="#162535" font-size="18" font-weight="400" text-anchor="start">GND</text>
+<circle cx="208" cy="249" r="5" fill="#006c66" stroke="#006c66"/>
+<polyline points="208,249 208,219 229,219" fill="none" stroke="#006c66" stroke-width="3"/>
+<rect x="229" y="212" width="40" height="14" rx="0" fill="#ffffff" stroke="#162535"/>
+<polyline points="269,219 298,219 298,230" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="285,230 311,230" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="290,236 306,236" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="295,242 301,242" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="249" y="202" fill="#162535" font-size="17" font-weight="700" text-anchor="middle">10 kΩ</text>
+<text x="26" y="349" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">Check the printed pin labels. Attach any antenna at ANT.</text>
+</g>
+<g id="controls" transform="translate(620,109)">
+<rect x="0" y="0" width="572" height="361" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">Keypad and cockpit switch</text>
+<rect x="343" y="55" width="204" height="233" rx="9" fill="#f2f6fa" stroke="#acbeca"/>
+<text x="356" y="79" fill="#162535" font-size="16" font-weight="700" text-anchor="start">4×4 keypad</text>
+<text x="26" y="105" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D22</text>
+<polyline points="143,99 343,99" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="99" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="105" fill="#162535" font-size="18" font-weight="400" text-anchor="start">R1</text>
+<text x="26" y="129" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D24</text>
+<polyline points="143,123 343,123" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="123" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="129" fill="#162535" font-size="18" font-weight="400" text-anchor="start">R2</text>
+<text x="26" y="153" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D26</text>
+<polyline points="143,147 343,147" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="147" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="153" fill="#162535" font-size="18" font-weight="400" text-anchor="start">R3</text>
+<text x="26" y="177" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D28</text>
+<polyline points="143,171 343,171" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="171" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="177" fill="#162535" font-size="18" font-weight="400" text-anchor="start">R4</text>
+<text x="26" y="201" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D30</text>
+<polyline points="143,195 343,195" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="195" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="201" fill="#162535" font-size="18" font-weight="400" text-anchor="start">C1</text>
+<text x="26" y="225" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D32</text>
+<polyline points="143,219 343,219" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="219" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="225" fill="#162535" font-size="18" font-weight="400" text-anchor="start">C2</text>
+<text x="26" y="249" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D34</text>
+<polyline points="143,243 343,243" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="243" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="249" fill="#162535" font-size="18" font-weight="400" text-anchor="start">C3</text>
+<text x="26" y="273" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D36</text>
+<polyline points="143,267 343,267" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="267" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="273" fill="#162535" font-size="18" font-weight="400" text-anchor="start">C4</text>
+<text x="26" y="327" fill="#866022" font-size="18" font-weight="700" text-anchor="start">D4</text>
+<polyline points="143,321 222,321" fill="none" stroke="#866022" stroke-width="3"/>
+<circle cx="225" cy="321" r="4" fill="#ffffff" stroke="#866022"/>
+<polyline points="229,319 269,303" fill="none" stroke="#866022" stroke-width="3"/>
+<circle cx="274" cy="321" r="4" fill="#ffffff" stroke="#15191e"/>
+<polyline points="278,321 319,321 319,330" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="306,330 332,330" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="311,336 327,336" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="316,342 322,342" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="366" y="327" fill="#162535" font-size="18" font-weight="700" text-anchor="start">Maintained switch</text>
+<text x="366" y="349" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">COM and NO on SPDT</text>
+</g>
+<g id="photoresistor" transform="translate(28,489)">
+<rect x="0" y="0" width="572" height="283" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">Photoresistor divider</text>
+<text x="26" y="78" fill="#b22a34" font-size="18" font-weight="700" text-anchor="start">5V</text>
+<polyline points="143,72 257,72 257,94" fill="none" stroke="#b22a34" stroke-width="3"/>
+<rect x="250" y="94" width="14" height="37" rx="0" fill="#ffffff" stroke="#a44715"/>
+<polyline points="257,131 257,153 143,153" fill="none" stroke="#a44715" stroke-width="3"/>
+<text x="26" y="159" fill="#a44715" font-size="18" font-weight="700" text-anchor="start">A0</text>
+<text x="287" y="119" fill="#162535" font-size="18" font-weight="700" text-anchor="start">Photoresistor</text>
+<polyline points="238,92 250,104" fill="none" stroke="#a44715" stroke-width="1.7"/>
+<polyline points="244,104 250,104 250,98" fill="none" stroke="#a44715" stroke-width="1.7"/>
+<polyline points="228,104 241,117" fill="none" stroke="#a44715" stroke-width="1.7"/>
+<polyline points="235,117 241,117 241,111" fill="none" stroke="#a44715" stroke-width="1.7"/>
+<circle cx="257" cy="153" r="5" fill="#a44715" stroke="#a44715"/>
+<polyline points="257,153 257,179" fill="none" stroke="#a44715" stroke-width="3"/>
+<rect x="250" y="179" width="14" height="34" rx="0" fill="#ffffff" stroke="#162535"/>
+<polyline points="257,213 257,230" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="244,230 270,230" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="249,236 265,236" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="254,242 260,242" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="287" y="202" fill="#162535" font-size="18" font-weight="700" text-anchor="start">10 kΩ</text>
+<polyline points="257,153 421,153 421,185" fill="none" stroke="#a44715" stroke-width="3" stroke-dasharray="6 6"/>
+<polyline points="411,185 431,185" fill="none" stroke="#455b6d" stroke-width="3"/>
+<polyline points="411,194 431,194" fill="none" stroke="#455b6d" stroke-width="3"/>
+<polyline points="421,194 421,230" fill="none" stroke="#15191e" stroke-width="3" stroke-dasharray="6 6"/>
+<polyline points="408,230 434,230" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="413,236 429,236" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="418,242 424,242" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="444" y="191" fill="#162535" font-size="17" font-weight="700" text-anchor="start">100 nF</text>
+<text x="444" y="213" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">optional</text>
+<text x="26" y="268" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">Keep the 10 kΩ resistor at the Mega end if extending the sensor.</text>
+</g>
+<g id="leds" transform="translate(620,489)">
+<rect x="0" y="0" width="572" height="283" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">Status LEDs</text>
+<text x="26" y="87" fill="#805700" font-size="18" font-weight="700" text-anchor="start">D6</text>
+<text x="75" y="87" fill="#162535" font-size="17" font-weight="400" text-anchor="start">Yellow</text>
+<polyline points="143,81 205,81" fill="none" stroke="#805700" stroke-width="3"/>
+<rect x="205" y="74" width="47" height="14" rx="0" fill="#ffffff" stroke="#805700"/>
+<text x="229" y="70" fill="#805700" font-size="15" font-weight="700" text-anchor="middle">330 Ω</text>
+<polyline points="252,81 293,81" fill="none" stroke="#805700" stroke-width="3"/>
+<polygon points="293,71 315,81 293,91" fill="#f7c94d" stroke="#805700" stroke-width="2"/>
+<polyline points="315,70 315,92" fill="none" stroke="#805700" stroke-width="2.4"/>
+<polyline points="295,66 305,56" fill="none" stroke="#805700" stroke-width="1.6"/>
+<polyline points="300,56 305,56 305,61" fill="none" stroke="#805700" stroke-width="1.6"/>
+<polyline points="303,66 313,56" fill="none" stroke="#805700" stroke-width="1.6"/>
+<polyline points="308,56 313,56 313,61" fill="none" stroke="#805700" stroke-width="1.6"/>
+<polyline points="315,81 440,81 440,89" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="427,89 453,89" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="432,95 448,95" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="437,101 443,101" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="26" y="134" fill="#1f59a4" font-size="18" font-weight="700" text-anchor="start">D7</text>
+<text x="75" y="134" fill="#162535" font-size="17" font-weight="400" text-anchor="start">Blue</text>
+<polyline points="143,128 205,128" fill="none" stroke="#1f59a4" stroke-width="3"/>
+<rect x="205" y="121" width="47" height="14" rx="0" fill="#ffffff" stroke="#1f59a4"/>
+<text x="229" y="117" fill="#1f59a4" font-size="15" font-weight="700" text-anchor="middle">330 Ω</text>
+<polyline points="252,128 293,128" fill="none" stroke="#1f59a4" stroke-width="3"/>
+<polygon points="293,118 315,128 293,138" fill="#8ebbfc" stroke="#1f59a4" stroke-width="2"/>
+<polyline points="315,117 315,139" fill="none" stroke="#1f59a4" stroke-width="2.4"/>
+<polyline points="295,113 305,103" fill="none" stroke="#1f59a4" stroke-width="1.6"/>
+<polyline points="300,103 305,103 305,108" fill="none" stroke="#1f59a4" stroke-width="1.6"/>
+<polyline points="303,113 313,103" fill="none" stroke="#1f59a4" stroke-width="1.6"/>
+<polyline points="308,103 313,103 313,108" fill="none" stroke="#1f59a4" stroke-width="1.6"/>
+<polyline points="315,128 440,128 440,136" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="427,136 453,136" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="432,142 448,142" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="437,148 443,148" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="26" y="181" fill="#82386c" font-size="18" font-weight="700" text-anchor="start">D8</text>
+<text x="75" y="181" fill="#162535" font-size="17" font-weight="400" text-anchor="start">Red</text>
+<polyline points="143,175 205,175" fill="none" stroke="#82386c" stroke-width="3"/>
+<rect x="205" y="168" width="47" height="14" rx="0" fill="#ffffff" stroke="#82386c"/>
+<text x="229" y="164" fill="#82386c" font-size="15" font-weight="700" text-anchor="middle">330 Ω</text>
+<polyline points="252,175 293,175" fill="none" stroke="#82386c" stroke-width="3"/>
+<polygon points="293,165 315,175 293,185" fill="#f5a1aa" stroke="#82386c" stroke-width="2"/>
+<polyline points="315,164 315,186" fill="none" stroke="#82386c" stroke-width="2.4"/>
+<polyline points="295,160 305,150" fill="none" stroke="#82386c" stroke-width="1.6"/>
+<polyline points="300,150 305,150 305,155" fill="none" stroke="#82386c" stroke-width="1.6"/>
+<polyline points="303,160 313,150" fill="none" stroke="#82386c" stroke-width="1.6"/>
+<polyline points="308,150 313,150 313,155" fill="none" stroke="#82386c" stroke-width="1.6"/>
+<polyline points="315,175 440,175 440,183" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="427,183 453,183" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="432,189 448,189" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="437,195 443,195" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="26" y="228" fill="#146346" font-size="18" font-weight="700" text-anchor="start">D13</text>
+<text x="75" y="228" fill="#162535" font-size="17" font-weight="400" text-anchor="start">Green</text>
+<polyline points="143,222 205,222" fill="none" stroke="#146346" stroke-width="3"/>
+<rect x="205" y="215" width="47" height="14" rx="0" fill="#ffffff" stroke="#146346"/>
+<text x="229" y="211" fill="#146346" font-size="15" font-weight="700" text-anchor="middle">330 Ω</text>
+<polyline points="252,222 293,222" fill="none" stroke="#146346" stroke-width="3"/>
+<polygon points="293,212 315,222 293,232" fill="#93d6af" stroke="#146346" stroke-width="2"/>
+<polyline points="315,211 315,233" fill="none" stroke="#146346" stroke-width="2.4"/>
+<polyline points="295,207 305,197" fill="none" stroke="#146346" stroke-width="1.6"/>
+<polyline points="300,197 305,197 305,202" fill="none" stroke="#146346" stroke-width="1.6"/>
+<polyline points="303,207 313,197" fill="none" stroke="#146346" stroke-width="1.6"/>
+<polyline points="308,197 313,197 313,202" fill="none" stroke="#146346" stroke-width="1.6"/>
+<polyline points="315,222 440,222 440,230" fill="none" stroke="#15191e" stroke-width="3"/>
+<polyline points="427,230 453,230" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="432,236 448,236" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<polyline points="437,242 443,242" fill="none" stroke="#15191e" stroke-width="2.5"/>
+<text x="26" y="268" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">Cathodes face GND. Each LED uses its own 330 Ω resistor.</text>
+</g>
+<g id="infrared" transform="translate(28,791)">
+<rect x="0" y="0" width="572" height="249" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">ELEGOO IR receiver</text>
+<rect x="343" y="62" width="204" height="141" rx="9" fill="#f2f6fa" stroke="#acbeca"/>
+<text x="356" y="86" fill="#162535" font-size="16" font-weight="700" text-anchor="start">IR receiver module</text>
+<text x="26" y="117" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D11</text>
+<polyline points="143,111 343,111" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="111" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="117" fill="#162535" font-size="18" font-weight="400" text-anchor="start">S / OUT</text>
+<text x="26" y="151" fill="#b22a34" font-size="18" font-weight="700" text-anchor="start">5V</text>
+<polyline points="143,145 343,145" fill="none" stroke="#b22a34" stroke-width="3"/>
+<circle cx="343" cy="145" r="3.5" fill="#b22a34" stroke="#b22a34"/>
+<text x="356" y="151" fill="#162535" font-size="18" font-weight="400" text-anchor="start">VCC</text>
+<text x="26" y="185" fill="#15191e" font-size="18" font-weight="700" text-anchor="start">GND</text>
+<polyline points="143,179 343,179" fill="none" stroke="#15191e" stroke-width="3"/>
+<circle cx="343" cy="179" r="3.5" fill="#15191e" stroke="#15191e"/>
+<text x="356" y="185" fill="#162535" font-size="18" font-weight="400" text-anchor="start">GND / −</text>
+<text x="26" y="230" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">Aim the rounded face toward the usual remote positions.</text>
+</g>
+<g id="clock" transform="translate(620,791)">
+<rect x="0" y="0" width="572" height="249" rx="14" fill="#ffffff" stroke="#c9d6df"/>
+<text x="26" y="39" fill="#162535" font-size="24" font-weight="700" text-anchor="start">DS3231 clock · optional</text>
+<rect x="343" y="55" width="204" height="162" rx="9" fill="#f2f6fa" stroke="#acbeca"/>
+<text x="356" y="79" fill="#162535" font-size="16" font-weight="700" text-anchor="start">DS3231 module</text>
+<text x="26" y="105" fill="#006c66" font-size="18" font-weight="700" text-anchor="start">D20 / SDA</text>
+<polyline points="143,99 343,99" fill="none" stroke="#006c66" stroke-width="3"/>
+<circle cx="343" cy="99" r="3.5" fill="#006c66" stroke="#006c66"/>
+<text x="356" y="105" fill="#162535" font-size="18" font-weight="400" text-anchor="start">SDA</text>
+<text x="26" y="138" fill="#6b4093" font-size="18" font-weight="700" text-anchor="start">D21 / SCL</text>
+<polyline points="143,132 343,132" fill="none" stroke="#6b4093" stroke-width="3"/>
+<circle cx="343" cy="132" r="3.5" fill="#6b4093" stroke="#6b4093"/>
+<text x="356" y="138" fill="#162535" font-size="18" font-weight="400" text-anchor="start">SCL</text>
+<text x="26" y="171" fill="#b22a34" font-size="18" font-weight="700" text-anchor="start">5V</text>
+<polyline points="143,165 343,165" fill="none" stroke="#b22a34" stroke-width="3"/>
+<circle cx="343" cy="165" r="3.5" fill="#b22a34" stroke="#b22a34"/>
+<text x="356" y="171" fill="#162535" font-size="18" font-weight="400" text-anchor="start">VCC</text>
+<text x="26" y="204" fill="#15191e" font-size="18" font-weight="700" text-anchor="start">GND</text>
+<polyline points="143,198 343,198" fill="none" stroke="#15191e" stroke-width="3"/>
+<circle cx="343" cy="198" r="3.5" fill="#15191e" stroke="#15191e"/>
+<text x="356" y="204" fill="#162535" font-size="18" font-weight="400" text-anchor="start">GND</text>
+<text x="26" y="238" fill="#455b6d" font-size="15" font-weight="400" text-anchor="start">Adds UTC timestamps to the error log.</text>
+</g>
+</g></svg>

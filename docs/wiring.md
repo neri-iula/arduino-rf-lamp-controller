@@ -21,6 +21,21 @@ Disconnect power from the Mega before changing connections. Join the breadboard 
 | DS3231 RTC module | 1 optional | Adds UTC timestamps to stored errors |
 | 100 nF ceramic capacitor | 1 optional | Can filter brief spikes on a long photoresistor connection |
 
+## Wiring diagram
+
+[Open the wiring image at full size](cirkit/wiring.png) · [Open the pin-level schematic](wiring.svg)
+
+### Open the editable diagram
+
+1. Download [lamp-controller.ckt](cirkit/lamp-controller.ckt).
+2. Open [Cirkit Designer](https://app.cirkitdesigner.com/project) and start with a blank canvas.
+3. Choose **File → Import → Import Local Cirkit File → Open As New File** and select the downloaded file.
+4. Click **Fit Screen To Bounds** in the top toolbar if the diagram is cropped. Use **File → Save Local Copy** to keep an edited copy.
+
+The import works in the browser without signing in. The file includes both RF modules, the IR receiver, the guarded switch, the bare photoresistor, and the optional clock and capacitor. The four-pin receiver and guarded switch use custom drawings with editable connectors. The circuit is a physical wiring reference.
+
+The diagram uses the breadboard's right-hand rails to distribute 5 V and ground. Place resistors and signal joints on separate strips as needed for your physical layout. Use the printed labels on the modules to confirm connector order. The earlier [Wokwi layout](wokwi/diagram.json) is also available.
+
 ## Pin-to-pin connections
 
 | Part | Part pin or connection | Arduino Mega destination |
@@ -41,6 +56,7 @@ Disconnect power from the Mega before changing connections. Join the breadboard 
 | Photoresistor | Either leg | `5V` |
 | Photoresistor | Other leg | `A0` sense node on breadboard |
 | Photoresistor resistor | 10 kΩ between sense node and ground | `A0` node to `GND` |
+| Ceramic capacitor, optional | 100 nF across the sense node and ground | `A0` node to `GND` |
 | Keypad | `R1`, `R2`, `R3`, `R4` | `D22`, `D24`, `D26`, `D28` |
 | Keypad | `C1`, `C2`, `C3`, `C4` | `D30`, `D32`, `D34`, `D36` |
 | DS3231, optional | `SDA`, `SCL` | `D20/SDA`, `D21/SCL` |

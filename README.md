@@ -6,9 +6,7 @@ The project was built and tested with the HPL601RF floor lamp. The Arduino hardw
 
 ## Why this project started
 
-My floor lamp would sometimes jump to a different lighting mode with nobody touching the controls. It still happened with the batteries removed from the original RF-remote. I suspect the lamp's RF receiver was detecting signals from nearby radio stations, but the cause remaines uncertain. 
-
-Pressing the desired preset on the original remote reliably brought the lamp back to that setting.
+The HPL601RF floor lamp would sometimes jump to a different lighting mode with nobody touching the controls. It still happened with the batteries removed from the original remote. Wrapping the lamp's receiver area in aluminum foil had no effect, and the cause remained unknown. Pressing the desired preset on the original remote reliably brought the lamp back to that setting.
 
 That made it possible to build a workaround outside the lamp. The first Arduino prototype learned and replayed the remote's RF commands on a timer. Adding a photoresistor let the controller check the lamp's light output and replay the selected preset when it detected a change. The lamp's internal wiring stayed intact.
 
@@ -60,11 +58,17 @@ arduino-cli compile --fqbn arduino:avr:mega:cpu=atmega2560 firmware/lamp_optical
 
 Upload from the IDE or use `arduino-cli upload --fqbn arduino:avr:mega:cpu=atmega2560 --port PORT firmware/lamp_optical`, replacing `PORT` with the Mega's port as listed by `arduino-cli board list`.
 
+## Wiring diagram
+
+[![Arduino Mega wiring with the RF modules, clock, keypad, switch, IR receiver, and photoresistor](docs/cirkit/wiring.png)](docs/cirkit/wiring.png)
+
+[Editable Cirkit Designer project](docs/wiring.md#open-the-editable-diagram) · [Pin-to-pin wiring table](docs/wiring.md#pin-to-pin-connections)
+
 ## Documentation
 
 | Guide | What it covers |
 |---|---|
-| [Wiring and parts](docs/wiring.md) | Every Mega pin, the RF DATA pull-down, keypad ribbon, LEDs, IR receiver, photoresistor cable, and optional clock |
+| [Wiring and parts](docs/wiring.md) | Components, Cirkit Designer import, and pin-to-pin connections |
 | [Setup and operation](docs/operation.md) | Calibration, recording custom presets, power, keypad and remote controls, and a hardware checklist |
 | [Diagnostics and clock](docs/diagnostics.md) | USB commands, persistent faults, UTC setup, and troubleshooting |
 | [Firmware internals](docs/firmware.md) | Guard state transitions, capture and replay timing, and EEPROM layout |
