@@ -4,6 +4,12 @@ A standalone Arduino Mega 2560 controller for a floor lamp that occasionally cha
 
 The project was built and tested with the HPL601RF floor lamp. The Arduino hardware stays outside the lamp and communicates with it over RF. The optical feedback measures brightness at one spot on the diffuser, so two settings with similar readings can look alike to the controller.
 
+## Why this project started
+
+The HPL601RF floor lamp would sometimes jump to a different lighting mode with nobody touching the controls. It still happened with the batteries removed from the original remote. Wrapping the lamp's receiver area in aluminum foil had no effect, and the cause remained unknown. Pressing the desired preset on the original remote reliably brought the lamp back to that setting.
+
+That made it possible to build a workaround outside the lamp. The first Arduino prototype learned and replayed the remote's RF commands on a timer. Adding a photoresistor let the controller check the lamp's light output and replay the selected preset when it detected a change. The lamp's internal wiring stayed intact.
+
 ## What it does
 
 - Stores up to **10 RF sequences**, including a base preset followed by adjustments such as brightness-down.
