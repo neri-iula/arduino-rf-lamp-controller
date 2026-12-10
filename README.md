@@ -6,7 +6,7 @@ The project was built and tested with the HPL601RF floor lamp. The Arduino hardw
 
 ## Why this project started
 
-My floor lamp would sometimes jump to a different lighting mode with nobody touching the controls. It still happened with the batteries removed from the original RF-remote. I suspect it the lamp's RF receiver was detecting signals from nearby radio stations, but the cause remaines uncertain. 
+My floor lamp would sometimes jump to a different lighting mode with nobody touching the controls. It still happened with the batteries removed from the original RF-remote. I suspect the lamp's RF receiver was detecting signals from nearby radio stations, but the cause remaines uncertain. 
 
 Pressing the desired preset on the original remote reliably brought the lamp back to that setting.
 
