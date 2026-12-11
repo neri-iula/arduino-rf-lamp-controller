@@ -77,6 +77,7 @@ Upload from the IDE or use `arduino-cli upload --fqbn arduino:avr:mega:cpu=atmeg
 | [Light probe](tools/light_probe/light_probe.ino) | A separate sketch for plotting `A0` and measuring stable three-second ranges |
 
 ## Optional improvements
+- [ ] **Implement time-based automatic changes:** Change the light mode based on specific pre-set times of day. 
 - [ ] **Count successful automatic corrections:** Measure how often the lamp changes itself, even when recovery succeeds. Keep the counter separate from the error journal so successful recoveries can't crowd out faults.
 - [ ] **Use a color sensor:** Distinguish modes with overlapping photoresistor readings. Compare brightness and color across the modes in use before choosing how to classify them.
 
